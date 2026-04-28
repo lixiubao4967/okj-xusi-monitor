@@ -4,6 +4,15 @@
 
 ---
 
+## 获取代码
+
+```bash
+git clone https://github.com/lixiubao4967/okj-xusi-monitor.git
+cd okj-xusi-monitor
+```
+
+---
+
 ## 环境要求
 
 - macOS（通知功能依赖系统弹窗）
